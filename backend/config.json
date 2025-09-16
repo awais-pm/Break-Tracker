@@ -1,0 +1,12 @@
+{
+  "clubName": "Awais Club",
+  "ownerCredentials": {
+    "username": "admin",
+    "password": "123"
+  },
+  "jwtSecret": "your-jwt-secret-key-here",
+  "totalTables": 8,
+  "frameRate": 200,
+  "currency": "PKR",
+  "timezone": "Asia/Karachi"
+}
